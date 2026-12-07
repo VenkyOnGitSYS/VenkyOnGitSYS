@@ -23,12 +23,9 @@ I am passionate about data science and machine learning , striving to build inno
 ### Visualisation tools 📊 
 ![Tableau](https://img.shields.io/badge/-Tableau-E97627?style=flat&logo=tableau&logoColor=white)
 ![Power BI](https://img.shields.io/badge/-Power%20BI-F2C811?style=flat&logo=powerbi&logoColor=black)
+[![Apache Superset](https://img.shields.io/badge/Apache_Superset-20A7C9?style=flat-square&logo=apachesuperset&logoColor=white)](https://superset.apache.org/)
 
 ###  DataBases 🗄️
 ![MySQL](https://img.shields.io/badge/-MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/-MongoDB-47A248?style=flat&logo=mongodb&logoColor=white)
-
-
-By the end of this year , 
-  i want to be able to update this board with projects in 
-    ML, Visualisation, Data science and PostgreSQL 💫
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
